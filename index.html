@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accessible Eye Controller</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="soothing">
+    <header class="hero">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top">Accessible Eye Controller</a>
+        <div class="nav-actions">
+          <select id="themeSelect" aria-label="Colour scheme">
+            <option value="soothing">Soothing</option>
+            <option value="high-contrast">High contrast</option>
+            <option value="color-blind">Colour friendly</option>
+          </select>
+          <a class="small-button" href="downloads/Accessible_Eye_Controller_Final.zip">Download</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Hackathon assistive technology</p>
+          <h1>Control a laptop with eye movement and blinks.</h1>
+          <p class="lede">
+            A webcam-based accessibility prototype that tracks gaze, supports blink actions,
+            and includes inclusive display settings for safer, clearer use.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="downloads/Accessible_Eye_Controller_Final.zip">Download working app</a>
+            <a class="secondary" href="#run">Run instructions</a>
+          </div>
+        </div>
+
+        <div class="tracker-demo" aria-label="Animated eye tracking preview">
+          <canvas id="trackerCanvas" width="760" height="460"></canvas>
+          <div class="demo-label">
+            <span>Tracking preview</span>
+            <strong>Safe test mode</strong>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section features" aria-labelledby="features-title">
+        <div class="section-heading">
+          <p class="eyebrow">What it does</p>
+          <h2 id="features-title">Built for inclusive interaction</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <span class="icon">01</span>
+            <h3>Eye tracking</h3>
+            <p>Uses a webcam with MediaPipe FaceMesh and iris landmarks to estimate gaze direction.</p>
+          </article>
+          <article>
+            <span class="icon">02</span>
+            <h3>Blink actions</h3>
+            <p>Triple blink can click. Longer blinks can pause controls or trigger emergency flow.</p>
+          </article>
+          <article>
+            <span class="icon">03</span>
+            <h3>Inclusive settings</h3>
+            <p>Includes high contrast, colour-blind friendly, soothing colours, text sizes, and language options.</p>
+          </article>
+          <article>
+            <span class="icon">04</span>
+            <h3>Local privacy</h3>
+            <p>The real tracker runs on the user's own laptop, so webcam control stays local.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="run" aria-labelledby="run-title">
+        <div>
+          <p class="eyebrow">How to run</p>
+          <h2 id="run-title">The public site is a demo. The tracker runs locally.</h2>
+          <p>
+            A normal hosted website cannot control a user's mouse with Python. Download the app,
+            run it locally, then open the local control page.
+          </p>
+        </div>
+        <div class="steps">
+          <pre><code>py -3.12 -m pip install -r requirements.txt
+py -3.12 app_server.py 8765</code></pre>
+          <p>Then open <strong>http://127.0.0.1:8765</strong> on that laptop.</p>
+        </div>
+      </section>
+
+      <section class="section compact" aria-labelledby="submit-title">
+        <p class="eyebrow">Submission package</p>
+        <h2 id="submit-title">Ready for GitHub Pages</h2>
+        <p>
+          Upload this public demo folder to a GitHub repository and enable Pages. The download
+          button includes the working Python app zip.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>Accessible Eye Controller</span>
+      <a href="downloads/Accessible_Eye_Controller_Final.zip">Download app zip</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

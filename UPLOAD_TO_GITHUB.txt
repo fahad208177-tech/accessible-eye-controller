@@ -1,0 +1,31 @@
+Upload To GitHub Pages
+
+Important:
+The link you sent is a GitHub Project board. GitHub Pages needs a repository.
+
+Fastest setup:
+1. Go to https://github.com/new
+2. Repository name:
+   accessible-eye-controller
+3. Set visibility to Public.
+4. Create repository.
+5. Upload all files from this public_demo folder:
+   - index.html
+   - styles.css
+   - script.js
+   - downloads/Accessible_Eye_Controller_Final.zip
+6. Commit the files.
+7. Go to Settings > Pages.
+8. Under Build and deployment:
+   - Source: Deploy from a branch
+   - Branch: main
+   - Folder: / (root)
+9. Save.
+
+Your public link will look like:
+
+https://fahad208177-tech.github.io/accessible-eye-controller/
+
+Notes:
+- The public page is a demo and download page.
+- The real tracker must be downloaded and run locally because it uses Python, webcam access, and laptop mouse control.

@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python (the packaged app in the release download is Python-based)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local build/test artifacts
+*.zip
+*.log
